@@ -281,6 +281,41 @@
     });
   })();
 
+  /* ------------------------------------------------- 正文图片点击放大
+     事件委托到正文容器：图片点开放大遮罩，再点图片或遮罩空白处关闭，
+     Esc 也能关闭。大图按视口尺寸缩放（max-width/height 见 _refresh.less），
+     桌面与触屏共用同一套 click 逻辑。 */
+  (function initImageLightbox() {
+    var entry = document.querySelector('.article-entry');
+    if (!entry) return;
+    var overlay = document.createElement('div');
+    overlay.className = 'lb-overlay';
+    overlay.hidden = true;
+    var bigImg = document.createElement('img');
+    bigImg.alt = '';
+    overlay.appendChild(bigImg);
+    document.body.appendChild(overlay);
+
+    function close() {
+      overlay.hidden = true;
+      bigImg.removeAttribute('src');
+    }
+    on(entry, 'click', function (e) {
+      var img = e.target;
+      if (!img || img.tagName !== 'IMG') return;
+      var src = img.getAttribute('data-src') || img.currentSrc || img.src;
+      if (!src) return;
+      e.preventDefault();
+      bigImg.src = src;
+      bigImg.alt = img.alt || '';
+      overlay.hidden = false;
+    });
+    on(overlay, 'click', close);
+    on(document, 'keydown', function (e) {
+      if (e.key === 'Escape' && !overlay.hidden) close();
+    });
+  })();
+
   /* ------------------------------------------------------ 标签页标题 */
   if (cfg.changeTitle) {
     var normalTitle = document.title;

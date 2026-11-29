@@ -1084,3 +1084,24 @@ body.l_body .article-entry .highlight .name { color: var(--tok-title); }
   *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
   .post-card:hover, .post-card:hover .post-card__thumb img, .profile-social a:hover { transform: none; }
 }
+
+/* ---------------------------------------------- 17. 正文图片点击放大 */
+.article-entry img { cursor: zoom-in; }
+.lb-overlay {
+  position: fixed; inset: 0; z-index: 9999;
+  display: flex; align-items: center; justify-content: center;
+  padding: 3vmin;
+  background: rgba(0, 0, 0, .88);
+  cursor: zoom-out;
+  -webkit-tap-highlight-color: transparent;
+}
+.lb-overlay[hidden] { display: none; }
+.lb-overlay img {
+  display: block;
+  max-width: 94vw;
+  max-height: 88vh;
+  width: auto; height: auto;
+  object-fit: contain;
+  cursor: zoom-out;
+  border-radius: 4px;
+}

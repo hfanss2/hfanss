@@ -7,7 +7,6 @@ tags:
 categories: 
 - hexo
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/019.jpg
-newimg: false
 zhailu: 码云pages+hexo搭建个性博客超详细搭建过程，图文搭建过程，适应于github+gitlab+coding+cos
 ---
 > 码云pages+hexo搭建个性博客

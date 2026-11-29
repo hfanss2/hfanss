@@ -28,7 +28,8 @@
         <%= authorName %>
       </span>
       <% if (post.topimg == true) { %><span class="badge">置顶</span><% } %>
-      <% if (post.newimg == true) { %><span class="badge badge--new">新</span><% } %>
+      <%# 「新」徽章：只输出发布日期时间戳，由 site.js 在浏览器端按访问时间判断是否显示（10 天内） %>
+      <span class="badge badge--new js-new-badge" data-post-date="<%= date(post.date, 'X') %>" style="display:none">新</span>
     </div>
     <% if (excerptText) { %><p class="post-card__excerpt"><%= excerptText %></p><% } %>
   </div>

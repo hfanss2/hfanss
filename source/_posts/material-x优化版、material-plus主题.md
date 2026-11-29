@@ -9,7 +9,6 @@ tags:
 categories: 
 - hexo
 img: https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/034.jpg
-newimg: false
 zhailu: 基于material-x主题魔改的hexo主题，material-plus主题，增添了部分功能，集成统计，广告。。。。。
 ---
 

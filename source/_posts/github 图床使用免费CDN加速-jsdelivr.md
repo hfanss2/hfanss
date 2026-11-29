@@ -7,7 +7,6 @@ tags:
 categories: 
 - 免费图床
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/124.jpg
-newimg: false
 comments: true
 zhailu: 使用github+jsdelivr制作的免费CDN图床，右键一键上传，复制粘贴使用，快捷方便，居家旅行必备 (◕‿◕)。
 ---

@@ -11,7 +11,6 @@ tags:
 categories: 
 - hexo #文章分类
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/128.jpg
-newimg: false
 zhailu: 基于屠城hexo主题优化版,个人自用版;优化部分显示效果，增加部分配置;增加强制https 开关.底部文件集成 关于我、微信
 ---
 

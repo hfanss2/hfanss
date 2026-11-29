@@ -9,7 +9,6 @@ tags:
 categories: 
 - github pages
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/122.jpg
-newimg: false
 comments: true
 zhailu: 使用github pages+netlify使用免费的CDN服务给博客网站进行加速，一键关联项目，自动部署，速度比较不错
 ---

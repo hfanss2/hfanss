@@ -6,7 +6,6 @@ tags:
 categories: 
 - Java
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/028.jpg
-newimg: false
 zhailu: 学习记录-小技巧，在Java开发web网站中设置ico图标，ico图标放在webapp下，在JSP页面引入图标
 ---
 > 学习记录：小技巧

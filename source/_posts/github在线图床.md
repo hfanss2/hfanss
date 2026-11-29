@@ -9,7 +9,6 @@ tags:
 categories:
 - 免费图床
 img: https://gcore.jsdelivr.net/gh/hfanss2/githubpic@main/blog/01-gallery-pc.jpg
-newimg: true
 comments: true
 zhailu: GitX图床是一套基于GitHub API的在线图床，一个网页即可上传图片到自己的GitHub仓库并生成CDN链接，配置保存在浏览器本地，无需服务器、无需后端。
 ---

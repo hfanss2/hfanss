@@ -6,7 +6,6 @@ tags:
 categories: 
 - Java
 img:   https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/032.jpg
-newimg: false
 zhailu: 在Java开发中使用最原始的JDBC链接数据库，最简单的java链接数据库代码呈现，驱动-获得链接-获得Statement-链接-获取
 ---
 > 学习记录：复习

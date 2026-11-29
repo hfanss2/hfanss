@@ -8,7 +8,6 @@ tags:
 categories: 
 - hexo
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/015.jpg
-newimg: false
 comments: true
 zhailu: 新发现一个部署hexo的好地方，且自带CDN，完全免费，操作也异常简单，发帖共享下
 ---

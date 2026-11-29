@@ -7,7 +7,6 @@ tags:
 categories: 
 - hexo
 img: https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/014.png
-newimg: false
 comments: true
 zhailu: hexo部署至FTP服务器和腾讯云cos的方法，除了部署至github和coding等主流的服务器上，还可以有更多的选择
 ---

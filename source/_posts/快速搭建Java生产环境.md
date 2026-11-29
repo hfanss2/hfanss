@@ -6,7 +6,6 @@ tags:
 categories: 
 - Java
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/050.jpg
-newimg: false
 comments: true
 zhailu: 本文指导开发者如何快速搭建一个Java生产环境，适用于windows系统下的使用
 ---

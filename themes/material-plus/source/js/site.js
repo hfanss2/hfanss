@@ -267,6 +267,20 @@
     }
   }
 
+  /* --------------------------------------- 「新」徽章：按发布日期动态判断
+     data-post-date 为 Hexo 输出的 Unix 秒级时间戳。用访问时的当前时间判断，
+     10 天内（含未来发布日期）显示「新」，超过 10 天保持隐藏；无需重新构建。 */
+  (function refreshNewBadges() {
+    var badges = document.querySelectorAll('.js-new-badge[data-post-date]');
+    if (!badges.length) return;
+    var TEN_DAYS = 10 * 24 * 60 * 60 * 1000;
+    Array.prototype.forEach.call(badges, function (badge) {
+      var postedAt = Number(badge.getAttribute('data-post-date')) * 1000;
+      if (!isFinite(postedAt)) return;
+      if (Date.now() - postedAt <= TEN_DAYS) badge.style.display = '';
+    });
+  })();
+
   /* ------------------------------------------------------ 标签页标题 */
   if (cfg.changeTitle) {
     var normalTitle = document.title;

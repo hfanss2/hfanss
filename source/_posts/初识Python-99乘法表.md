@@ -7,7 +7,6 @@ tags:
 categories: 
 - Python
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/008.jpg 
-newimg: false
 comments: true
 zhailu: 都说人生苦短，要用python，听说有些省市还将此语言列为小学计算机课程，今天也来尝试下
 ---

@@ -6,7 +6,6 @@ tags:
 categories: 
 - Java
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/080.jpg
-newimg: false
 comments: true
 zhailu: Java也是可以做桌面程序的。只不过需要运行在装有JDK的电脑环境上，所以应用不是很广泛，但是用来提高自身的代码逻辑还是可以的！
 ---

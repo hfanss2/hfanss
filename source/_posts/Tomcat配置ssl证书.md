@@ -6,7 +6,6 @@ tags:
 categories: 
 - Tomcat
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/036.jpg
-newimg: false
 comments: true
 zhailu: 最近搞这个https搞的头疼，百度下载的ssl证书没有密码，纠结了很久.特开贴记录一下，希望后来的同学们少走点弯路
 ---

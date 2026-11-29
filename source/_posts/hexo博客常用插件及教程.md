@@ -8,7 +8,6 @@ tags:
 categories: 
 - hexo
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/016.jpg
-newimg: false
 zhailu: 为大家总结下hexo常用的插件与教程;合理的使用插件能够提高hexo的效率....有需要的却找不到的，或者有优化方面都可以咨询我
 ---
 > 为大家总结下hexo常用的插件与教程

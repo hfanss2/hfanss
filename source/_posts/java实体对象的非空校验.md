@@ -6,7 +6,6 @@ tags:
 categories: 
 - Java
 img:  https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/005.jpg
-newimg: false
 comments: true
 zhailu: 工作中遇到针对API中存在的实体类的非空校验，写了个通用工具类，通过反射去实现效果
 ---

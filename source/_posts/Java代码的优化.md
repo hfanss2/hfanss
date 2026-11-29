@@ -6,7 +6,6 @@ tags:
 categories: 
 - Java
 img: https://gcore.jsdelivr.net/gh/hfanss2/githubpic@master/blog/030.jpg
-newimg: false
 comments: true
 zhailu: 做java也很久了，自己也积累了一些代码优化方面的心得，一个好的代码是体现程序员水平的最直观体现，下面来看一下代码方面比较常见的优化点
 ---

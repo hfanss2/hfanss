@@ -337,10 +337,7 @@
     document.head.appendChild(s);
   }
   function loadThirdParty() {
-    if (cfg.baiduAnalytics) {
-      window._hmt = window._hmt || [];
-      injectScript('https://hm.baidu.com/hm.js?' + cfg.baiduAnalytics);
-    }
+    /* 百度统计已改由 layout/_partial/head.ejs 全站统一注入，此处不再加载，避免重复计数 */
     if (cfg.baiduPush) {
       injectScript(location.protocol === 'https:'
         ? 'https://zz.bdstatic.com/linksubmit/push.js'

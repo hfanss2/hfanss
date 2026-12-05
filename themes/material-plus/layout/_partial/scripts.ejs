@@ -2,7 +2,7 @@
   var siteCfg = {
     root: config.root || '/',
     searchPath: url_for('search.xml'),
-    baiduAnalytics: theme.baidu_analytics_key || '',
+    /* 百度统计已改由 head.ejs 全站注入，此处不再传给 site.js */
     baiduPush: theme.baidu_push === true,
     busuanzi: true,
     changeTitle: theme.changeTitle || '',

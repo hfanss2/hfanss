@@ -108,5 +108,5 @@ search:                             # 【已用】搜索配置组
 
 # 【章节·已用】11. 第三方统计与杂项：scripts.ejs / site.js 读取
 changeTitle: 咦，页面崩溃了！         # 【已用】切到后台标签页时显示的标题文字
-baidu_analytics_key: 7e379e642cd39853f41b062fafa891d6  # 【已用】百度统计站点密钥，闲时加载统计脚本
+baidu_analytics_key: 7e379e642cd39853f41b062fafa891d6  # 【已用】百度统计站点密钥；留空则不加载统计脚本
 baidu_push: true                    # 【已用】是否闲时加载百度链接自动推送脚本

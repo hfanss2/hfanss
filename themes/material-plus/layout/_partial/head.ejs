@@ -36,4 +36,16 @@
   <link rel="icon" href="<%= theme.shortcut_icon %>" />
   <%- css('style.css') %>
   <style>:root{--profile-bg:url('<%- profileBg %>');--profile-cover:<%= profileCover %>;--comment-bg:url('<%- commentBg %>')}</style>
+  <%# 百度统计：baidu_analytics_key 有值才加载，key 由主题 _config.yml 配置 %>
+  <% if (theme.baidu_analytics_key) { %>
+  <script>
+  var _hmt = _hmt || [];
+  (function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?<%= theme.baidu_analytics_key %>";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+  })();
+  </script>
+  <% } %>
 </head>
